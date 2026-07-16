@@ -88,7 +88,7 @@ UniRitter — 2021 a 2025
 
 - LinkedIn: (https://www.linkedin.com/in/marcos-renan-ribeiro)
 - GitHub: (https://github.com/RenanRibeiro2024)
-- E-mail: ribeirorenan294@yahoo.com.br
+- E-mail: (ribeirorenan294@yahoo.com.br)
 
 ---
 
