@@ -67,9 +67,15 @@ Tenho experiência com:
 - Sistema de conciliação bancária automatizada
 - Automação de extração e tratamento de relatórios financeiros
 - Dashboards de DRE, fluxo de caixa e indicadores gerenciais
-- Projeto Extrato SOS para consolidação de dados financeiros
 
 ---
+
+## 📌 Portfólios 
+
+- Projeto extrato-sos para consolidação de dados financeiros          ([https://github.com/RenanRibeiro2024/extrato-sos])
+- Projeto rr-suporte para consolidação de dados financeiros pessoais  ([https://github.com/RenanRibeiro2024/rr-suporte])
+- Projeto Fralda Tracker para monitoramento de preços do e-commerce   ([https://github.com/RenanRibeiro2024/Fralda-Tracker])
+
 
 ## 🎓 Formação
 
