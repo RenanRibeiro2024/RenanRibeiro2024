@@ -72,9 +72,9 @@ Tenho experiência com:
 
 ## 📌 Portfólios 
 
-- Projeto extrato-sos para consolidação de dados financeiros          ([https://github.com/RenanRibeiro2024/extrato-sos])
-- Projeto rr-suporte para consolidação de dados financeiros pessoais  ([https://github.com/RenanRibeiro2024/rr-suporte])
-- Projeto Fralda Tracker para monitoramento de preços do e-commerce   ([https://github.com/RenanRibeiro2024/Fralda-Tracker])
+- Projeto extrato-sos para consolidação de dados financeiros          (https://github.com/RenanRibeiro2024/extrato-sos)
+- Projeto rr-suporte para consolidação de dados financeiros pessoais  (https://github.com/RenanRibeiro2024/rr-suporte)
+- Projeto Fralda Tracker para monitoramento de preços do e-commerce   (https://github.com/RenanRibeiro2024/Fralda-Tracker)
 
 
 ## 🎓 Formação
@@ -86,8 +86,8 @@ UniRitter — 2021 a 2025
 
 ## 📫 Contato
 
-- [LinkedIn](https://www.linkedin.com/in/marcos-renan-ribeiro)
-- [GitHub](https://github.com/RenanRibeiro2024)
+- LinkedIn: (https://www.linkedin.com/in/marcos-renan-ribeiro)
+- GitHub: (https://github.com/RenanRibeiro2024)
 - E-mail: ribeirorenan294@yahoo.com.br
 
 ---
