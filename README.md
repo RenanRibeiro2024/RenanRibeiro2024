@@ -1,104 +1,89 @@
 # 👋 Olá, eu sou Marcos Renan Ribeiro da Rosa
 
-🎓 Tecnólogo em Big Data e Inteligência Analítica  
-📊 Analista de Dados | Analista de BI  
-🐍 Python | SQL | Power BI | Excel | RPA  
+📊 Analista de Dados | Analista de BI | Analytics Engineer  
+☁️ BigQuery | GCP | Dataform  
+🐍 Python | SQL | Power BI | Automação  
 📍 Porto Alegre - RS  
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou Analista de Dados com formação em Ciência de Dados pela UniRitter e experiência prática em Business Intelligence, automação de processos (RPA) e análise financeira.
+Sou Analista de Dados com experiência em engenharia de dados, Business Intelligence, automação de processos e modelagem analítica.
 
-Atuo na modelagem de dados, construção de dashboards estratégicos e desenvolvimento de soluções automatizadas que:
+Atuo na construção de soluções completas de dados, desde a extração e transformação até a disponibilização de informações em dashboards e modelos analíticos.
 
-- Otimizam processos
-- Reduzem erros operacionais
-- Apoiam a tomada de decisão
-- Geram eficiência financeira
+Tenho experiência com:
 
-Tenho perfil analítico, visão de negócio e foco em melhoria contínua.
-
----
-
-## 💼 Experiência Profissional
-
-### 🏢 Analista de BI Jr  
-**Milanezi e Rodrigues Consultoria Financeira**  
-📅 Fev/2025 – Set/2025  
-
-- Modelagem e estruturação de bases de dados
-- Desenvolvimento de dashboards de DRE, Fluxo de Caixa e KPIs financeiros
-- Automação de extração de relatórios bancários
-- Implementação de RPA para conciliação bancária automática
-- Integração de dados com Python, Pandas e Power Query
+- Desenvolvimento de pipelines e camadas analíticas no BigQuery
+- Modelagem e transformação de dados com SQL e Dataform
+- Automação e processamento de dados com Python
+- Construção de dashboards e indicadores no Power BI
+- Desenvolvimento de processos de ETL e RPA
+- Modelagem estatística e avaliação de modelos preditivos
+- Tradução de regras de negócio em soluções de dados
 
 ---
 
-### 📊 Estagiário em Análise de Dados  
-**Milanezi e Rodrigues Consultoria Financeira**  
-📅 Fev/2024 – Fev/2025  
+## 🛠️ Tecnologias
 
-- Desenvolvimento de dashboards no Power BI
-- Automação com Selenium, BotCity, Cypress e PyAutoGUI
-- Tratamento e modelagem de dados com Python e Pandas
-- Conciliação bancária e análise de discrepâncias financeiras
+### Dados e Cloud
 
----
+- Google BigQuery
+- Google Cloud Platform
+- Dataform
+- SQL
+- ETL e pipelines de dados
 
-## 🛠️ Stack Técnica
+### Programação e automação
 
-### 📊 BI & Dados
-- Power BI
-- DAX
-- Power Query
-- Modelagem de Dados
-- Excel Avançado
-
-### 🐍 Programação
 - Python
 - Pandas
-- SQL
-
-### 🤖 Automação (RPA)
 - Selenium
 - BotCity
-- Cypress
 - PyAutoGUI
 - OpenCV
 
-### 🔧 Versionamento
+### Business Intelligence
+
+- Power BI
+- DAX
+- Power Query
+- Modelagem de dados
+- Excel
+
+### Desenvolvimento
+
 - Git
 - GitHub
+- GitHub Actions
 
 ---
 
-## 📌 Projetos Desenvolvidos
+## 📌 Principais projetos
 
-✔ Sistema de Conciliação Bancária Automática  
-✔ Automação de Extração de Relatórios Financeiros  
-✔ Dashboards Analíticos de DRE e Fluxo de Caixa  
-✔ Indicadores Financeiros e KPIs Gerenciais  
-
----
-
-## 🎓 Certificações
-
-- Excel para Análise de Dados  
-- SQL para Data Science  
-- Análise de Dados com Python  
-- Power BI e Clínica de BI  
+- Modelos analíticos para projeção e análise de eventos
+- Pipelines de transformação de dados no BigQuery
+- Sistema de conciliação bancária automatizada
+- Automação de extração e tratamento de relatórios financeiros
+- Dashboards de DRE, fluxo de caixa e indicadores gerenciais
+- Projeto Extrato SOS para consolidação de dados financeiros
 
 ---
 
+## 🎓 Formação
+
+**Tecnólogo em Big Data e Inteligência Analítica**  
+UniRitter — 2021 a 2025
+
+---
 
 ## 📫 Contato
 
-📎 LinkedIn: https://www.linkedin.com/in/marcos-renan-ribeiro  
-📧 Email: ribeirorenan294@yahoo.com.br  
-💻 Portfólio: https://github.com/RenanRibeiro2024  
+- [LinkedIn](https://www.linkedin.com/in/marcos-renan-ribeiro)
+- [GitHub](https://github.com/RenanRibeiro2024)
+- E-mail: ribeirorenan294@yahoo.com.br
 
 ---
 
-💡 "Transformando dados em decisões e processos manuais em sistemas inteligentes."
+> Transformando dados em informações confiáveis, automações e decisões de negócio.
