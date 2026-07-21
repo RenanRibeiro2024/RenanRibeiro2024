@@ -1,58 +1,74 @@
-# 👋 Olá, eu sou Marcos Renan Ribeiro da Rosa
+# 👋 Olá! Eu sou o Marcos Renan Ribeiro da Rosa
 
-📊 Analista de Dados | Analista de BI | Analytics Engineer  
-☁️ BigQuery | GCP | Dataform  
-🐍 Python | SQL | Power BI | Automação  
-📍 Porto Alegre - RS  
+### Analista de Dados | Analytics Engineer
 
----
+Construo soluções de dados ponta a ponta, desde a aquisição e transformação dos dados até a modelagem analítica e disponibilização de informações para tomada de decisão.
 
-## 🚀 Sobre mim
+Atualmente atuo com **Google BigQuery, SQL, Python, Dataform, Power BI e Google Cloud Platform**, desenvolvendo pipelines analíticos, automações e dashboards voltados para negócios.
 
-Sou Analista de Dados com experiência em engenharia de dados, Business Intelligence, automação de processos e modelagem analítica.
-
-Atuo na construção de soluções completas de dados, desde a extração e transformação até a disponibilização de informações em dashboards e modelos analíticos.
-
-Tenho experiência com:
-
-- Desenvolvimento de pipelines e camadas analíticas no BigQuery
-- Modelagem e transformação de dados com SQL e Dataform
-- Automação e processamento de dados com Python
-- Construção de dashboards e indicadores no Power BI
-- Desenvolvimento de processos de ETL e RPA
-- Modelagem estatística e avaliação de modelos preditivos
-- Tradução de regras de negócio em soluções de dados
+📍 Porto Alegre - RS
 
 ---
 
-## 🛠️ Tecnologias
+# 🚀 Sobre mim
 
-### Dados e Cloud
+Sou Analista de Dados com atuação em **Analytics Engineering**, desenvolvendo soluções que conectam dados, tecnologia e regras de negócio.
+
+Minha experiência envolve todo o ciclo de dados:
+
+- Extração e integração de dados
+- Transformação e modelagem analítica
+- Desenvolvimento de pipelines
+- Automação de processos
+- Business Intelligence
+- Modelagem estatística
+- Desenvolvimento de dashboards
+- Disponibilização de indicadores para tomada de decisão
+
+Ao longo da minha trajetória desenvolvi soluções envolvendo:
+
+- pipelines analíticos utilizando BigQuery e SQL;
+- transformação e modelagem de dados com Dataform;
+- automações utilizando Python;
+- dashboards em Power BI para acompanhamento de DRE, fluxo de caixa, indicadores financeiros, resultados operacionais e projeções;
+- integração entre BigQuery e Power BI;
+- desenvolvimento de modelos semânticos e medidas DAX;
+- diagnóstico e resolução de problemas de atualização no Power BI Service;
+- automação de processos financeiros utilizando RPA.
+
+Tenho interesse especial por **Análise de Dados e Analytics Engineering**, arquitetura de dados e desenvolvimento de soluções escaláveis voltadas ao negócio.
+
+---
+
+# 🛠️ Stack Principal
+
+### ☁️ Dados & Cloud
 
 - Google BigQuery
 - Google Cloud Platform
 - Dataform
 - SQL
-- ETL e pipelines de dados
+- ETL
+- Data Pipelines
 
-### Programação e automação
+### 🐍 Engenharia e Automação
 
 - Python
 - Pandas
+- Playwright
 - Selenium
 - BotCity
 - PyAutoGUI
 - OpenCV
 
-### Business Intelligence
+### 📊 Analytics & BI
 
 - Power BI
 - DAX
 - Power Query
-- Modelagem de dados
-- Excel
+- Modelagem de Dados
 
-### Desenvolvimento
+### 🔧 Desenvolvimento
 
 - Git
 - GitHub
@@ -60,36 +76,68 @@ Tenho experiência com:
 
 ---
 
-## 📌 Principais projetos
+# 📌 Projetos em Destaque
 
-- Modelos analíticos para projeção e análise de eventos
-- Pipelines de transformação de dados no BigQuery
-- Sistema de conciliação bancária automatizada
-- Automação de extração e tratamento de relatórios financeiros
-- Dashboards de DRE, fluxo de caixa e indicadores gerenciais
+## 🍼 Fralda Tracker
 
----
+Pipeline completo para monitoramento automatizado de preços em grandes redes farmacêuticas.
 
-## 📌 Portfólios 
+**Tecnologias**
 
-- Projeto extrato-sos para consolidação de dados financeiros          (https://github.com/RenanRibeiro2024/extrato-sos)
-- Projeto rr-suporte para consolidação de dados financeiros pessoais  (https://github.com/RenanRibeiro2024/rr-suporte)
-- Projeto Fralda Tracker para monitoramento de preços do e-commerce   (https://github.com/RenanRibeiro2024/Fralda-Tracker)
+Python • Playwright • BigQuery • SQL • Power BI • GitHub Actions
 
+**Destaques**
 
-## 🎓 Formação
+- Coleta automatizada
+- Pipeline de processamento
+- Camada analítica no BigQuery
+- Dashboard interativo
+- Atualização automática diária
 
-**Tecnólogo em Big Data e Inteligência Analítica**  
-UniRitter — 2021 a 2025
+➡️ https://github.com/RenanRibeiro2024/Fralda-Tracker
 
 ---
 
-## 📫 Contato
+## 💰 Extrato SOS
 
-- LinkedIn: (https://www.linkedin.com/in/marcos-renan-ribeiro)
-- GitHub: (https://github.com/RenanRibeiro2024)
-- E-mail: (ribeirorenan294@yahoo.com.br)
+Projeto voltado para automação da coleta, tratamento e consolidação de dados financeiros.
+
+**Tecnologias**
+
+Python • ETL • Automação
+
+➡️ https://github.com/RenanRibeiro2024/extrato-sos
 
 ---
 
-> Transformando dados em informações confiáveis, automações e decisões de negócio.
+## 🧾 RR Suporte
+
+Sistema para organização e consolidação de informações financeiras pessoais.
+
+➡️ https://github.com/RenanRibeiro2024/rr-suporte
+
+---
+
+# 🎓 Formação
+
+**Tecnólogo em Big Data e Inteligência Analítica**
+
+UniRitter
+
+2021 — 2025
+
+---
+
+# 📫 Vamos conversar?
+
+💼 LinkedIn
+
+www.linkedin.com/in/marcos-renan-ribeiro
+
+📂 GitHub
+
+github.com/RenanRibeiro2024
+
+📧 Email
+
+ribeirorenan294@yahoo.com.br
